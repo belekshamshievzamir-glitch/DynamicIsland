@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>Dynamic Island</string>
+	<key>CFBundleExecutable</key>
+	<string>DynamicIsland</string>
+	<key>CFBundleIdentifier</key>
+	<string>local.dynamicisland.app</string>
+	<key>CFBundleName</key>
+	<string>DynamicIsland</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.5.0</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>local.dynamicisland.app</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>dynamicisland</string>
+			</array>
+		</dict>
+	</array>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>15.0</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSAppleEventsUsageDescription</key>
+	<string>Dynamic Island sends your replies to Messages when you answer from the island, and uses Pages, Keynote and Numbers to convert documents, presentations and spreadsheets.</string>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>Dynamic Island shows when AirPods and other Bluetooth devices connect.</string>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>Dynamic Island shows your next event and reminds you 5 minutes before it starts.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Dynamic Island shows a mirror (camera preview) when you open the Mirror tab.</string>
+	<key>NSDownloadsFolderUsageDescription</key>
+	<string>Dynamic Island shows download progress in the island.</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSLocationUsageDescription</key>
+	<string>Dynamic Island shows the local weather in the island.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Dynamic Island shows the local weather in the island.</string>
+</dict>
+</plist>
